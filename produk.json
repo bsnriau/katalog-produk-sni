@@ -10,7 +10,8 @@
         "alamat": "BTP Blok M, Jl. Tamalanrea Selatan II, No.139,Tamalanrea, Makassar, Sulawesi Selatan",
         "image": "foto_produk/Gula Palma Clemira.webp",
         "medsos": [
-            { "platform": "instagram", "url": "https://www.instagram.com/clemira_aren igsh=MXY2YTdocnVjdnlzbQ==" }
+            { "platform": "instagram", "url": "https://www.instagram.com/clemira_aren/"},
+             { "platform":"website", "url": "https://linktr.ee/clemiragulaaren" }
         ]
     },
     { 
@@ -1892,5 +1893,357 @@
         "alamat": "Jl. Adi Soka No.21 Adipura RT.001 RW.006, Kel. Rancabolang, Kec. Gedebage, Kota Bandung, Provinsi Jawa Barat ",
         "image": "foto_produk/Sambal Ikan Lafizan.webp",
         "medsos": [{ "platform": "instagram", "url": "https://www.instagram.com/lafizanstore/reels/" }]
+    },
+    {
+        "id": 141,
+        "nama": "Profil Rangka Baja Ringan",
+        "merek": "AA BAJA",
+        "tahun": "2026",
+        "ukm": "CV AA Brothers Dua",
+        "kategori": "Non Pangan",
+        "judulSni": "SNI 8399:2017 Profil rangka baja ringan",
+        "alamat": "LK VI RT 011 RW 006, Kutaraja, Kayuagung, Kab. Ogan Komering Ilir, Sumatera Selatan",
+        "image": "foto_produk/AA Brother.webp",
+        "medsos": []
+    },
+    {
+        "id": 142,
+        "nama": "Spirulina Powder",
+        "merek": "ALBITEC",
+        "tahun": "2026",
+        "ukm": "PT. Alga Bioteknologi Indonesia",
+        "kategori": "Pangan",
+        "judulSni": "SNI 8468 : 2024 Spirulina (Arthrospira spp.) kering",
+        "alamat": "Jetis Terawas RT 03 RW 03, Kelurahan Cepoko, Kecamatan Gunungpati,Kota Semarang, Provinsi Jawa Tengah",
+        "image": "foto_produk/algabioteknologi.webp",
+        "medsos": [
+            {
+                "platform": "instagram",
+                "url": "https://www.instagram.com/spirulina.albitec/"
+            },
+            {
+                "platform": "website",
+                "url": "https://albitec.carrd.co/"
+            }
+        ]
+    },
+    {
+        "id": 143,
+        "nama": "Batik Tulis",
+        "merek": "Sembung Batik",
+        "tahun": "2026",
+        "ukm": "Sembung Batik",
+        "kategori": "Non Pangan",
+        "judulSni": "SNI 8302:2016/Amd.1:2019 Batik tulis,\nSNI 8303:2016/Amd.1:2019 Batik cap, \nSNI 8304:2016/Amd.1:2019 Batik kombinasi ",
+        "alamat": "Sembungan Rt 31/ Rw 14, Gulurejo, Lendah, Kulon progo, Yogyakarta",
+        "image": "foto_produk/batik sembung agridaya.webp",
+        "medsos": [
+            {
+                "platform": "instagram",
+                "url": "https://www.instagram.com/sembung_batik"
+            },
+            {
+                "platform": "website",
+                "url": "https://linktr.ee/Sembung_batik"
+            }
+        ]
+    },
+    {
+        "id": 144,
+        "nama": "Minuman Sari Buah",
+        "merek": "Markisa Flora",
+        "tahun": "2026",
+        "ukm": "CV. Al Hidayah Gowa",
+        "kategori": "Pangan",
+        "judulSni": "SNI 3719:2014 Minuman sari buah",
+        "alamat": "Kelurahan Tamaona, Desa/Kelurahan Tamaona, Kec. Tombolopao, Kab.\nGowa, Provinsi Sulawesi Selatan",
+        "image": "foto_produk/CV Al hidayah gowa.webp",
+        "medsos": []
+    },
+    {
+        "id": 145,
+        "nama": "Air Minum Dalam Kemasan",
+        "merek": "Rattiga Yumna",
+        "tahun": "2026",
+        "ukm": "CV Berkah Mitra Tiga Bersaudara",
+        "kategori": "Pangan",
+        "judulSni": "⁠SNI 3553:2023 Air mineral",
+        "alamat": "Pakkamisang, Desa/Kel. Pandang Timur, Kec. Campalagian, Kab. Polewali Mandar, Provinsi Sulawesi Barat",
+        "image": "foto_produk/cv berkah mitra bersaudara.webp",
+        "medsos": []
+    },
+    {
+        "id": 146,
+        "nama": "Susu Bubuk Kambing",
+        "merek": "Etawamu",
+        "tahun": "2026",
+        "ukm": "PT Etsa Bregas Makmur",
+        "kategori": "Pangan",
+        "judulSni": "SNI CXC 1:1969 Prinsip umum higiene pangan (CXC 1-1969 Rev. 2021, IDT)",
+        "alamat": "Druju, Margodadi, Kec. Seyegan, Kabupaten Sleman, Daerah Istimewa Yogyakarta 55561",
+        "image": "foto_produk/Etsa Bregas.webp",
+        "medsos": [
+            {
+                "platform": "instagram",
+                "url": "https://www.instagram.com/etawamu.official"
+            }
+        ]
+    },
+    {
+        "id": 147,
+        "nama": "Pupuk Organik Cair",
+        "merek": "Baji Ati",
+        "tahun": "2026",
+        "ukm": "Gapoktan Baji Ati",
+        "kategori": "Non Pangan",
+        "judulSni": "SNI 6729:2016 Sistem pertanian organik",
+        "alamat": "Kelurahan Bontotangnga, Kecamatan Tamalatea, Kabupaten Jeneponto",
+        "image": "foto_produk/Gapoktan Baji Ati sulsel.webp",
+        "medsos": []
+    },
+    {
+        "id": 148,
+        "nama": "Biskuit Bekatul",
+        "merek": "Lentul",
+        "tahun": "2025",
+        "ukm": "CV Global Net",
+        "kategori": "Pangan",
+        "judulSni": "SNI 2973:2022 Biskuit",
+        "alamat": "Jl. Batursari IV No. 875, Kel. Sawah Besar, Kec. Gayamsari,\nKota Semarang, Provinsi Jawa Tengah",
+        "image": "foto_produk/Global net.webp",
+        "medsos": [
+            {
+                "platform": "instagram",
+                "url": "https://www.instagram.com/superroti_semarang"
+            },
+            {
+                "platform": "website",
+                "url": "https://linktr.ee/superroti_semarang"
+            }
+        ]
+    },
+    {
+        "id": 149,
+        "nama": "Minyak atsiri seraiwangi",
+        "merek": "Duskar",
+        "tahun": "2026",
+        "ukm": "IKM Bunga Tani",
+        "kategori": "Non Pangan",
+        "judulSni": "SNI 3953:2019 Minyak atsiri seraiwangi tipe Jawa",
+        "alamat": "Dusun Kranjang RT 018 / RW OO9 Desa Wayame",
+        "image": "foto_produk/IKM BUNGA TANI.webp",
+        "medsos": []
+    },
+    {
+        "id": 150,
+        "nama": "Minyak atsiri Nilam",
+        "merek": "RG",
+        "tahun": "2026",
+        "ukm": "IKM Depot RG",
+        "kategori": "Non Pangan",
+        "judulSni": "SNI 2385:2019 Minyak atsiri nilam [Pogostemon cablin (Blanco) Benth.]",
+        "alamat": "Puncak pahamanu nusa, Desa/kelurahan namaelo, Kec. Kota Masohi, Kab. Maluku Tengah",
+        "image": "foto_produk/IKM Depot RG.webp",
+        "medsos": []
+    },
+    {
+        "id": 151,
+        "nama": "Galah sawit karbon",
+        "merek": "GËN-Terè",
+        "tahun": "2026",
+        "ukm": "PT Karyatama Bangun Sawit",
+        "kategori": "Non Pangan",
+        "judulSni": "SNI ISO 9001:2015 Sistem manajemen mutu - Persyaratan (ISO 9001:2015 IDT)",
+        "alamat": "Jl. Cangkringan, Duri, Kab. Sleman, Provinsi Daerah Istimewa Yogyakarta",
+        "image": "foto_produk/Karyatama bangun sawit.webp",
+        "medsos": [
+            {
+                "platform": "instagram",
+                "url": "https://www.instagram.com/gentere.id"
+            },
+            {
+                "platform": "website",
+                "url": "https://linktr.ee/infogentere"
+            }
+        ]
+    },
+    {
+        "id": 152,
+        "nama": "Minyak Atsiri Gaharu",
+        "merek": "Gaharu Sriwijaya",
+        "tahun": "2026",
+        "ukm": "PT Kemitraan Gaharu Sriwijaya",
+        "kategori": "Non Pangan",
+        "judulSni": "SNI ISO 9001:2015 Sistem manajemen mutu - Persyaratan (ISO 9001:2015 IDT)",
+        "alamat": "Jl. Lintas Timur Palembang-Jambi KM 73, Desa/Kelurahan Bukit Kecamatan Betung, Kabupaten Banyuasin, Sumatera Selatan",
+        "image": "foto_produk/Kemitraan gaharu.webp",
+        "medsos": [
+            {
+                "platform": "instagram",
+                "url": "https://www.instagram.com/oil.oud"
+            },
+            {
+                "platform": "website",
+                "url": "https://oneasiaoud.blogspot.com/"
+            }
+        ]
+    },
+    {
+        "id": 153,
+        "nama": "Biji Kopi",
+        "merek": "Kopi Arabica Rumbia Jeneponto",
+        "tahun": "2026",
+        "ukm": "Koperasi Produsen Petani Rumbia",
+        "kategori": "Pangan",
+        "judulSni": "SNI 2907:2008 Biji kopi",
+        "alamat": "Kambutta Beru Desa Je’netallasa Kec. Rumbia, Kab. Jeneponto",
+        "image": "foto_produk/Koperasi Rumbia.webp",
+        "medsos": []
+    },
+    {
+        "id": 154,
+        "nama": "Abon Ikan",
+        "merek": "Aisyah Kayangan",
+        "tahun": "2026",
+        "ukm": "Poklahsar Aisyah",
+        "kategori": "Pangan",
+        "judulSni": "SNI 7690:2019 Abon Ikan",
+        "alamat": "Jl. Kayangan, Kel. Lemba, Kec. Lalabata Kabupaten Soppeng",
+        "image": "foto_produk/Pohlasar aisyah.webp",
+        "medsos": []
+    },
+    {
+        "id": 155,
+        "nama": "Bumbu instan",
+        "merek": "Jenk Ranaa",
+        "tahun": "2026",
+        "ukm": "PT. Jenk Ranaa",
+        "kategori": "Pangan",
+        "judulSni": "SNI CXC 1:1969 Prinsip umum higiene pangan (CXC 1-1969 Rev. 2022, IDT)",
+        "alamat": "Perumahan Jene Madinging Regency",
+        "image": "foto_produk/PT Jenk Ranaa.webp",
+        "medsos": []
+    },
+    {
+        "id": 156,
+        "nama": "Minuman Rempah (serbuk/bubuk)",
+        "merek": "SEKAR JAWI",
+        "tahun": "2026",
+        "ukm": "SEKAR JAWI",
+        "kategori": "Pangan",
+        "judulSni": "SNI CXC 1:1969 Prinsip umum higiene pangan (CXC 1-1969 Rev. 2022, IDT)",
+        "alamat": "Peleman RT 09, Kalirandu, Kecamatan Kasihan, Kabupaten Bantul, Daerah Istimewa Yogyakarta",
+        "image": "foto_produk/Sekar Jawi.webp",
+        "medsos": [
+            {
+                "platform": "instagram",
+                "url": "https://www.instagram.com/sekarjawi_officialig"
+            },
+            {
+                "platform": "website",
+                "url": "https://msha.ke/sekarjawi"
+            }
+        ]
+    },
+    {
+        "id": 157,
+        "nama": "Selai Buah Nanas",
+        "merek": "Pinaloka",
+        "tahun": "2026",
+        "ukm": "PT Swarnabhumi Lestari Food",
+        "kategori": "Pangan",
+        "judulSni": "SNI 8419:2018 Jem jeli dan marmalad",
+        "alamat": "JALAN RAJA KECIK, Kel. Kampung Rempak, Kec. Siak, Kab. Siak, Provinsi Riau",
+        "image": "foto_produk/Pinaloka_Selai Buah.webp",
+        "medsos": [
+            {
+                "platform": "instagram",
+                "url": "https://www.instagram.com/pinaloka.id"
+            },
+            {
+                "platform": "website",
+                "url": "https://pinaloka-id.my.canva.site/"
+            }
+        ]
+    },
+    {
+        "id": 158,
+        "nama": "Kain Ecoprint",
+        "merek": "PATERA",
+        "tahun": "2026",
+        "ukm": "PATERA",
+        "kategori": "Non Pangan",
+        "judulSni": "SNI 7617:2013 Tekstil - Persyaratan zat warna azo kadar formaldehida dan kadar logam terekstraksi - - pada kain",
+        "alamat": "Jln. Prajurit Kemas Ali No. 304, Desa/Kelurahan Dua Ilir, Kec. Ilir Timur Dua, Kota Palembang, Provinsi Sumatera Selatan",
+        "image": "foto_produk/UKM Patera.webp",
+        "medsos": [
+            {
+                "platform": "instagram",
+                "url": "https://www.instagram.com/patera.fashion"
+            },
+            {
+                "platform": "website",
+                "url": "https://msha.ke/patera.ecoprint"
+            }
+        ]
+    },
+    {
+        "id": 159,
+        "nama": "Sabuk pengaman boncengan anak",
+        "merek": "Zatra",
+        "tahun": "2025",
+        "ukm": "Zatra",
+        "kategori": "Non Pangan",
+        "judulSni": "SNI ISO 9001:2015 Sistem manajemen mutu - Persyaratan (ISO 9001:2015 IDT)",
+        "alamat": "Zatra Office and Store Prmh, Jl. Permata Estate Jl. Klaseman Raya No.C1, Ngabean Wetan, Sinduharjo, Kec. Ngaglik, Kabupaten Sleman, Daerah Istimewa Yogyakarta 55581",
+        "image": "foto_produk/Zatra.webp",
+        "medsos": [
+            {
+                "platform": "instagram",
+                "url": "https://www.instagram.com/officialzatra/"
+            },
+            {
+                "platform": "website",
+                "url": "https://zatra.id/"
+            }
+        ]
+    },
+    {
+        "id": 160,
+        "nama": "Kopi Bubuk",
+        "merek": "Nilam Brothers",
+        "tahun": "2026",
+        "ukm": "Kopi Nilam Brother ( Zil'Arifah)",
+        "kategori": "Pangan",
+        "judulSni": "SNI 8964:2021 Kopi sangrai dan kopi bubuk",
+        "alamat": "JL. SUDIRMAN NO. 129 Kubu Rajo, Kel. Limo Kaum, Kec.\nLima Kaum, Kab. Tanah Datar, Provinsi Sumatera Barat",
+        "image": "foto_produk/Zil_Arifah.webp",
+        "medsos": [
+            {
+                "platform": "instagram",
+                "url": "https://www.instagram.com/kopinilambrothers.official/"
+            }
+        ]
+    },
+    {
+        "id": 161,
+        "nama": "Buah Kering",
+        "merek": "Pinaloka",
+        "tahun": "2026",
+        "ukm": "PT Svarnabhumi Lestari Food",
+        "kategori": "Pangan",
+        "judulSni": "SNI 3710:2018 Buah kering",
+        "alamat": "JALAN RAJA KECIK, Kel. Kampung Rempak, Kec. Siak, Kab. Siak, Provinsi Riau",
+        "image": "foto_produk/Pinaloka_Buah Kering.webp",
+        "medsos": [
+            {
+                "platform": "instagram",
+                "url": "https://www.instagram.com/pinaloka.id"
+            },
+            {
+                "platform": "website",
+                "url": "https://pinaloka-id.my.canva.site/"
+            }
+        ]
     }
 ]
